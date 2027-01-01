@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f2ec">
+<title>Sergio Guillen’s project carousel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="carousel.css"></head><body>
+<section id="stage" aria-label="Project showcase">
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <header><p>Web developer</p></header>
+  <h1><span>Sergio</span> <span>Guillen</span></h1>
+  <canvas id="ring" aria-hidden="true"></canvas>
+  <img id="flat" alt="" hidden>
+  <div id="dock">
+    <div id="info"><h2></h2><p></p><a target="_blank" rel="noopener"></a></div>
+    <div id="nav">
+      <button id="prev" aria-label="Previous project"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button id="play" aria-label="Pause rotation"><svg viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></svg></button>
+      <button id="next" aria-label="Next project"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+  </div>
+</section>
+<script src="projects.js"></script><script src="three.min.js"></script><script src="carousel.js"></script>
+</body></html>
