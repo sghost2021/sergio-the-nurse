@@ -2,4 +2,4 @@
 2:I[39756,["/sergio-the-nurse/_next/static/chunks/0dbhjjzl8qfwv.js"],"default"]
 3:I[37457,["/sergio-the-nurse/_next/static/chunks/0dbhjjzl8qfwv.js"],"default"]
 4:[]
-0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"E1ngXQKvr9xFQbR94-mqJ"}
+0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"urNlQd5WnAp-zHqIJf38h"}

@@ -104,16 +104,6 @@ const PROJECTS = [
     "url": "https://sghost2021.github.io/portfolio/projects/sentryscope/"
   },
   {
-    "img": "barber",
-    "name": "Phoenix Barber School",
-    "text": "Website for a barber school in Texarkana.",
-    "link": "Visit site",
-    "bg": "#1c1f9c",
-    "glow": "#c81f35",
-    "ink": "#ffffff",
-    "url": "https://phoenixbarberschooltexarkana.com/"
-  },
-  {
     "img": "academy",
     "name": "NurseSergio Nursing Academy",
     "text": "Study platform with practice questions and timed exams.",
