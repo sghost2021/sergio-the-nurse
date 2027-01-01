@@ -1,2 +1,2 @@
-:HL["/sergio-the-nurse/_next/static/chunks/0zijynm4yl1vs.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"urNlQd5WnAp-zHqIJf38h"}
+:HL["/sergio-the-nurse/_next/static/chunks/0~9q97k~b.rxn.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"GRIa8LLOSqgRsJoiT7Nui"}
